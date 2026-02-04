@@ -1,0 +1,172 @@
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  height: 100vh;
+  background-color: #ebf1ff;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.tarjeta-contenedor {
+  width: 600px;
+  border: 1px solid #ffffff;
+  border-radius: 20px;
+}
+
+.tarjeta {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+}
+
+.tarjeta-resumen {
+  padding: 30px 20px;
+}
+
+.tarjeta-resumen .ocupacion {
+  font-size: 11px;
+  font-weight: 700;
+  color: #1900ff;
+  text-align: right;
+}
+
+.tarjeta-resumen .nombre-completo {
+  margin: 0;
+  padding-top: 10px;
+}
+
+.descripcion {
+  margin: 0;
+  padding-top: 10px;
+}
+
+.redes-sociales nav {
+  width: 100%;
+  padding-top: 12px;
+  display: flex;
+  justify-content: space-around;
+}
+
+.tarjeta-resultado {
+  background: linear-gradient(180deg, #6a5cff, #2f2ce9);
+  border-radius: 20px;
+  padding: 30px 20px;
+  text-align: center;
+  color: white;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-around;
+}
+
+.tr-titulo {
+  opacity: 0.8;
+  margin-bottom: 20px;
+}
+
+.tr-circulo {
+  background: linear-gradient(180deg, #100db9a9, #6a5cff2c);
+  width: 120px;
+  height: 120px;
+  border-radius: 50%;
+  margin: 0 auto 20px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.tr-c-puntaje {
+  font-size: 40px;
+  font-weight: bold;
+}
+
+.tr-c-max {
+  font-size: 14px;
+  opacity: 0.7;
+}
+
+.tr-estado {
+  font-size: 22px;
+  font-weight: bold;
+  margin-bottom: 10px;
+}
+
+.tr-descripcion {
+  font-size: 14px;
+  opacity: 0.8;
+}
+
+/* Contenedor general del Summary */
+.summary {
+  padding: 30px;
+  background-color: white;
+  flex: 1; /* Para que ocupe el mismo ancho que tu parte azul */
+}
+
+.summary-title {
+  font-size: 1.25rem;
+  color: #303b5a;
+  margin-bottom: 25px;
+  font-weight: 700;
+}
+
+/* Filas de resultados */
+.summary-item {
+  display: flex;
+  justify-content: space-between; /* Separa el nombre del puntaje */
+  align-items: center;
+  padding: 16px;
+  border-radius: 12px;
+  margin-bottom: 16px;
+  font-weight: 700;
+}
+
+.flex-group {
+  display: flex;
+  align-items: center;
+  gap: 12px; /* Espacio entre icono y texto */
+}
+
+/* Colores de la imagen original */
+.reaction {
+  background-color: rgba(255, 87, 87, 0.1);
+  color: rgb(255, 87, 87);
+}
+.memory {
+  background-color: rgba(255, 176, 31, 0.1);
+  color: #ff9a27;
+}
+.verbal {
+  background-color: rgba(0, 189, 145, 0.1);
+  color: rgb(0, 189, 145);
+}
+.visual {
+  background-color: rgba(17, 37, 212, 0.1);
+  color: rgb(17, 37, 212);
+}
+
+/* Estilo del puntaje (ej: 80 / 100) */
+.score {
+  color: rgb(133, 137, 149);
+}
+.score span {
+  color: rgb(48, 59, 90);
+  margin-right: 5px;
+}
+
+/* Botón de Continuar */
+.btn-continue {
+  width: 100%;
+  padding: 16px;
+  border: none;
+  border-radius: 30px;
+  background-color: rgb(48, 59, 90);
+  color: white;
+  font-size: 1.1rem;
+  font-weight: 700;
+  cursor: pointer;
+  margin-top: 10px;
+  transition: background 0.3s;
+}
+
+.btn-continue:hover {
+  background: linear-gradient(to bottom, rgb(119, 85, 255), rgb(47, 44, 233));
+}
